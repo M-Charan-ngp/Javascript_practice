@@ -1,0 +1,3 @@
+[submodule "Ticket_booking"]
+	path = Ticket_booking
+	url = git@github.com:M-Charan-ngp/Ticket_Booking_CLI_JS.git
